@@ -391,7 +391,7 @@ class Generative_AI_interface:
             response = self.anthropic_client.messages.create(
                 model=self.get_specified_ai_model_name(),
                 max_tokens=20000,
-                temperature=1,
+                # temperature=1,
                 system=ct.AI_SYSTEM_INSTRUCTIONS,
                 messages=[{"role": "user", "content": [{"type": "text", "text": user_input_msg}]}],
                 # thinking={"type": "adaptive"},

@@ -4,7 +4,7 @@ default_i18n_lang = "ja"   # "en":English, "ja":Japanese / 日本語
 
 # UI Text Dictionary
 I18N_UI_TEXT_DICT = {
-    "APP_TITLE.en" : "Simple Flowchart Drawing Tool, HAYATE(颯)",
+    "APP_TITLE.en" : "HAYATE - Simple Flowchart Editor",
     "APP_TITLE.ja" : "簡易フローチャート作図ツール 颯(HAYATE)",
 
     "NODE_PROCESS_PARAMS_TEXT.en" : "Process",

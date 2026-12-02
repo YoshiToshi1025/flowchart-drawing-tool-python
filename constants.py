@@ -493,7 +493,7 @@ AI_MODEL = "claude-opus-5-5"  # Specify the AI model to use for generating flowc
 #   GeminiAI (gemini-*): "gemini-4-carbon", "gemini-4-argon", "gemini-4-hydrogen", "gemini-3.8-flash"
 #   AnthropicAI (claude-*): "claude-fable-5-2", "claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5"
 #   MoonshotAI (kimi-*): "kimi-k3.1-pro", "kimi-k3"
-#   SpaceXAI (grok-*): "grok-4.7", "grok-4.6"
+#   xAI (grok-*): "grok-4.7", "grok-4.6"
 #   LMStudio (lmstudio): "lmstudio" (LMStudio is a local model_URL)
 #   Unsloth (unsloth): "unsloth" (Unsloth is a local model_URL)
 
